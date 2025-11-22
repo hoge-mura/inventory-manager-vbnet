@@ -1,0 +1,16 @@
+# Visual Studio build
+bin/
+obj/
+.vs/
+
+# ユーザーごとの設定
+*.user
+*.suo
+
+# NuGet packages
+packages/
+
+# その他
+*.log
+*.tmp
+TestResults/
